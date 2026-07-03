@@ -1,0 +1,22 @@
+REPOSITÓRIO NOVO SEM ERROS
+
+Correções feitas:
+- Hero sem texto duplicado por cima da fachada.
+- Não há mockup/screenshot na galeria.
+- Não há foto grande acima da galeria.
+- Galeria usa apenas fotos reais filtradas.
+- Quadros pretos removidos.
+- Clube mantido com fotos reais.
+- WhatsApp: (12) 97814-0636.
+- Incluído .nojekyll para GitHub Pages.
+
+Arquivos:
+- index.html
+- styles.css
+- script.js
+- assets/
+- galeria/
+- .nojekyll
+
+Fotos da casa: 48
+Fotos do clube: 14
